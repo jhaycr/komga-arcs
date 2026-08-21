@@ -1,0 +1,15 @@
+{
+  "komga_url": "http://localhost:25600",
+  "api_key": "PUT-YOUR-KOMGA-API-KEY-HERE",
+  "library_name": "Comics",
+  "cbl_repo": "https://github.com/DieselTech/CBL-ReadingLists.git",
+  "ssh_host": null,
+  "data_dir": null,
+  "auto_import": {
+    "enabled": false,
+    "name_regex": null,
+    "path_contains": "/Events/",
+    "min_coverage": 0.65,
+    "min_books": 3
+  }
+}

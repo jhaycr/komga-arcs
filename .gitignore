@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+# never commit live credentials or per-library state
+config.json
+state.json
+data/
