@@ -3,7 +3,7 @@
 Hard-won rules (learned against a real 9,000-book library — do not regress):
 
 * Series are keyed by **folder name**, never Komga's series metadata title.
-  Metadata titles come from ComicInfo.xml and use forms like ``Wolverine
+  Metadata titles come from ComicInfo.xml and use forms like ``Some Series
   (2020-)`` or drop the year entirely; folder names are the ground truth.
 * Issue numbers are parsed from **file names**, falling back to Komga's number
   metadata only when the name has no parseable number. Komga's number field
@@ -11,8 +11,8 @@ Hard-won rules (learned against a real 9,000-book library — do not regress):
 * Year forms ``(2020)``, ``(2020-)`` and ``(2020-2023)`` are all understood.
 * The CBL volume year is **strict (+/-1)**: an entry with a volume year never
   matches a library series whose year differs by more than one — even when it
-  is the only series with that name. X-Terminators (2022) must never satisfy
-  an X-Terminators (1988) entry.
+  is the only series with that name. X-Outriders (2022) must never satisfy
+  an X-Outriders (1988) entry.
 * Leading "The " is stripped on both sides; ``&`` equals ``and``.
 """
 import re

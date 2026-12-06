@@ -194,7 +194,7 @@ def ensure_repo(cfg):
 def clean_event_name(fname):
     c = re.sub(r"^\[[^\]]*\]\s*", "",
                os.path.splitext(os.path.basename(fname))[0])
-    c = re.sub(r"\((Marvel Comics|DC Comics|Official|LoCG|WEB-CBRO|CBRO|CBH|"
+    c = re.sub(r"\(([A-Z][A-Za-z]* Comics|Official|LoCG|WEB-CBRO|CBRO|CBH|"
                r"MG|UXRO|CBT)\)", "", c)
     return re.sub(r"^\(?\d{4}[-–]?\d*\)?\s*", "", c).strip(" -")
 
